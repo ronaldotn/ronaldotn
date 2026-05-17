@@ -63,8 +63,8 @@ Innovador Tecnológico | Desarrollador Full-Stack | Consultor en IA | Automatiza
 
 ## 🔗 Connect / Conecta conmigo
 
-[![LinkedIn](https://img.shields.io/badge/-Ronald%20Quenta-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronaldotn)
-[![Email](https://img.shields.io/badge/-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/-Ronald%20Quenta-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronald-quenta/)
+[![Email](https://img.shields.io/badge/-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ronald.otn@gmail.com)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ronaldotn)
 
 ---
